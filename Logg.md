@@ -2,4 +2,6 @@
 
 Började med att sätta upp github repot.
 
-Sedan började jag med att ta en snabbkoll på RabbitMQ.
+Började med att ta en snabbkoll på RabbitMQ.
+
+Sen laddade jag ner Visual Studio.
