@@ -7,8 +7,10 @@ Språk/ramverk/programvaror
 * Vue.js
 * JQuery
 * Android Java
+
 Versionshantering/code reviews/buggrapportering etc
 * Bitbucket
+
 Tester
 * Xunit
 * Nunit
