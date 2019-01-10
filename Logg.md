@@ -13,3 +13,13 @@ Snabbt APL möte.
 Igår fick vi reda på att vi kommer mest röra frontenden, dvs Vue.js/MD-Bootstrap/javascript och lite MSsql.
 
 Laddade ner en demo av MD-Bootstrap, för att börja leka runt lite och lära mig om det.
+
+# 8/1 - 19
+Började leka runt lite med MD-Bootstrap, gjorde en laddbar, en tabbell m.m
+
+# 9/1 -19
+Började kolla lite på Vue dragndrop
+Och började skapa ett tictactoe spel
+
+# 10/1 - 19
+Fortsatte med tictactoe, men fastnade på javascript document select skit.
