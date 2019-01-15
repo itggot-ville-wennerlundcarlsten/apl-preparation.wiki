@@ -23,3 +23,12 @@ Och började skapa ett tictactoe spel
 
 # 10/1 - 19
 Fortsatte med tictactoe, men fastnade på javascript document select skit.
+
+# 11/1 -19
+Mer tictactoe, lyckades med document selector skiten.
+
+# 14/1 - 19
+Mer tictactoe, började med att kolla lite på mer avancerade drag and drop funktioner.
+
+#15/1 - 19
+implementerade färger när man håller över ett drop element, och lyckades.
