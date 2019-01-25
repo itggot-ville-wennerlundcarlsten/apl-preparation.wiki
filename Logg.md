@@ -32,3 +32,26 @@ Mer tictactoe, började med att kolla lite på mer avancerade drag and drop funk
 
 #15/1 - 19
 implementerade färger när man håller över ett drop element, och lyckades.
+
+# 16/1 - 19
+Påbörjade en planlösnings med dragndrop funktion.
+
+#17/1 - 19
+stötte på ett problem med 'renderingen' av fältet där man ska kunna lägga in rum.
+med Hjälp av Mike kom vi på en lösning. två dimensionell array.
+
+#18/1 - 19
+förfinade planlösningsfältet.
+
+# 21/1 - 19
+spånade lite idéer om hur man ska kunna lägga in rum i planlösningsfältet.
+Ett separat fält där man målar rummen o sedan sparar dem för att kunna lägga in de i planlösningen.
+
+# 22/1 - 19
+kodning för idéen
+
+# 23/1 - 19
+blir klar med koden för det separat fältet så man kan måla ett rum och sedan spara det.
+
+#24/1 - 19
+nu ska man kunna lägga in rummet i planlösningen, har lite problem med hur jag ska lösa det.
